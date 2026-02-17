@@ -1,0 +1,21 @@
+{
+  "name": "github-skills",
+  "description": "5 GitHub & Git Skills for Claude Code - search, workflow orchestration, advanced git, Actions CI/CD, and integration preview",
+  "version": "1.0.0",
+  "author": {
+    "name": "TJ Boudreaux",
+    "url": "https://github.com/tjboudreaux"
+  },
+  "homepage": "https://github.com/tjboudreaux/cc-github-skills",
+  "repository": "https://github.com/tjboudreaux/cc-github-skills",
+  "license": "MIT",
+  "keywords": [
+    "github",
+    "git",
+    "ci-cd",
+    "github-actions",
+    "pull-requests",
+    "code-search",
+    "worktrees"
+  ]
+}

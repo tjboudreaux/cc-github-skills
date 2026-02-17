@@ -1,0 +1,28 @@
+{
+  "name": "cc-github-skills",
+  "owner": {
+    "name": "TJ Boudreaux",
+    "email": "tj@tjboudreaux.com"
+  },
+  "metadata": {
+    "description": "GitHub & Git Skills for Claude Code - consolidated search, workflow orchestration, advanced git operations, Actions CI/CD, and integration preview",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "github-skills",
+      "source": "./",
+      "description": "5 GitHub & Git skills: unified search (code, commits, issues, PRs, repos), workflow orchestration (branches, commits, issues, PRs, worktrees), advanced git, GitHub Actions, and integration preview",
+      "version": "1.0.0",
+      "category": "productivity",
+      "tags": [
+        "github",
+        "git",
+        "ci-cd",
+        "devops",
+        "workflow",
+        "code-search"
+      ]
+    }
+  ]
+}
